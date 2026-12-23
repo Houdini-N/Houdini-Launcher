@@ -1,0 +1,93 @@
+﻿Licence agreement – Houdini & Twitch
+
+Version 2026-12-23-alpha-3. Copyright © 2026 Jaafar Jameel. All rights reserved.
+
+Jaafar Jameel, who publishes the Houdini & Twitch project under the developer name Houdini-N, is called "the owner" here.
+
+1. Ownership. The owner keeps all of their rights in the program, its source code, server code, design and documentation. You receive a right to use the program. It is not sold to you, and its source code is not included.
+2. What you may do. You may install and use the program free of charge during the Alpha, for private use on your own computers. You may make backup copies and link to the official download.
+3. What needs the owner's written permission:
+   - passing the program on or offering it for download
+   - selling, renting out, sublicensing or otherwise commercialising the program or changed versions of it
+   - changing the program, building on it or releasing it under another name
+   - using its code, design or online service in another product or service
+   - removing copyright notices or getting around technical limits
+   - decompiling the program or otherwise deriving its source code, except where the law allows it
+4. Videos and live streams. You may show the program in videos, live streams, pictures, reviews and guides, also when you earn money from the content, for example through advertising, sponsorship, subscriptions or gifts. That does not count as commercialising the program. You may not, however, sell the program, charge for access to it or give the impression of being the owner's partner. If you show other people's names, pictures or messages, you are responsible for having the right to do so.
+5. Official versions. Only versions that the owner publishes at https://github.com/Houdini-N/Houdini-Launcher are official. Nobody may, without written permission, claim to be or to represent the project or the owner, or distribute an unauthorised or changed version as official. You may always mention the project truthfully, for example in a review.
+6. The owner's right to earn money from the product. The owner reserves the right to charge for and earn money from the product through premium features, subscriptions, business licences, donations, partnerships and other lawful revenue models. You are told the price and terms in advance and never pay without having expressly agreed to it. Free use never turns into a paid subscription automatically. A donation is voluntary and gives no ownership, no influence and no extra features.
+7. Rights under the law. This agreement limits no right that the law gives you and that cannot be given up by contract. These include the right to make necessary backup copies, to observe, study and test how the program works, in certain cases to decompile it so that other programs can work with it, and your rights as a consumer. The law's rules on quotation and similar permitted use apply too. If a term conflicts with mandatory law, the law applies, and the rest of the agreement applies as far as that is reasonable.
+8. Parts made by others. The program contains components with licences of their own, listed in THIRD-PARTY-NOTICES.txt. For those parts, their licences come before this agreement, and nothing here limits the rights they give you. Microsoft's runtime files may be used only together with the program, under Microsoft's terms.
+9. Earlier versions. If you received an earlier copy under the GNU General Public License, you keep the rights that came with that copy.
+10. Names and trademarks. This agreement gives no right to use the program's name or logo as a mark for something of your own. Other names and trademarks belong to their owners. The program is not affiliated with or endorsed by them.
+11. Alpha and liability. The program is a test version and may contain faults. It is provided as is, without warranty, as far as the law allows. Back up what matters to you. Nothing here limits liability that may not be limited by law, for example for intent, gross negligence, personal injury, product liability or consumers' rights.
+12. Future versions. New versions, features and services may have other terms or cost money. An Alpha version that you already have is not charged for afterwards. Online services, such as Community, may change or end for technical, security, legal or financial reasons. If a service becomes substantially worse for you, you are told in reasonable time where possible, and can stop using it at no cost.
+13. Feedback. If you choose to send suggestions or bug reports, the owner may use them freely and without payment to improve the program. Your personal data is handled as the privacy policy says.
+14. Ending. If you seriously break this agreement, your right to use the program ends, and you are to uninstall it. If the breach can be put right, you first get a reasonable chance to do so, unless others urgently need protection.
+15. Law. Swedish law applies. If you are a consumer, you keep the protection that mandatory law in the country where you live gives you, and you can go to court there. The language versions are meant to say the same thing. If they differ, the Swedish one applies, but an unclear term is read in the consumer's favour where the law requires it.
+
+Written permission can be given by email. Ask the owner for it at houdiniandtwitch@gmail.com.
+
+========================================================================
+
+Licensavtal – Houdini & Twitch
+
+Version 2026-12-23-alpha-3. Copyright © 2026 Jaafar Jameel. Alla rättigheter förbehålls.
+
+Jaafar Jameel, som ger ut projektet Houdini & Twitch under utvecklarnamnet Houdini-N, kallas här "ägaren".
+
+1. Äganderätt. Ägaren behåller alla sina rättigheter till programmet, dess källkod, serverkod, design och dokumentation. Du får en rätt att använda programmet. Det säljs inte till dig, och källkoden ingår inte.
+2. Det här får du göra. Du får installera och använda programmet gratis under Alpha, för privat bruk på dina egna datorer. Du får göra säkerhetskopior och länka till den officiella nedladdningen.
+3. Det här kräver ägarens skriftliga tillstånd:
+   - att sprida programmet vidare eller lägga upp det för nedladdning
+   - att sälja, hyra ut, underlicensiera eller på annat sätt kommersialisera programmet eller ändrade versioner av det
+   - att ändra programmet, bygga vidare på det eller ge ut det under ett annat namn
+   - att använda dess kod, design eller nättjänst i en annan produkt eller tjänst
+   - att ta bort upphovsrättsuppgifter eller kringgå tekniska begränsningar
+   - att dekompilera eller på annat sätt ta fram källkoden, utom när lagen tillåter det
+4. Videor och direktsändningar. Du får visa programmet i videor, direktsändningar, bilder, recensioner och guider, även när du tjänar pengar på innehållet genom till exempel reklam, sponsring, prenumerationer eller gåvor. Det räknas inte som att kommersialisera programmet. Du får däremot inte sälja programmet, ta betalt för tillgång till det eller ge sken av att vara ägarens partner. Visar du andras namn, bilder eller meddelanden ansvarar du för att ha rätt till det.
+5. Officiella versioner. Bara versioner som ägaren själv ger ut på https://github.com/Houdini-N/Houdini-Launcher är officiella. Ingen får utan skriftligt tillstånd utge sig för att vara eller företräda projektet eller ägaren, eller sprida en obehörig eller ändrad version som officiell. Du får alltid nämna projektet sanningsenligt, till exempel i en recension.
+6. Ägarens rätt att tjäna pengar på produkten. Ägaren förbehåller sig rätten att ta betalt för och tjäna pengar på produkten genom premiumfunktioner, abonnemang, företagslicenser, donationer, partnerskap och andra lagliga intäktsmodeller. Du får veta pris och villkor i förväg och betalar aldrig utan att uttryckligen ha godkänt det. Gratis användning övergår aldrig automatiskt i ett betalt abonnemang. En donation är frivillig och ger ingen äganderätt, inget inflytande och inga extra funktioner.
+7. Rättigheter enligt lag. Avtalet begränsar inga rättigheter som lagen ger dig och som inte kan avtalas bort. Dit hör rätten att göra nödvändiga säkerhetskopior, att iaktta, undersöka och prova hur programmet fungerar, att i vissa fall dekompilera det för samverkan med andra program, och dina rättigheter som konsument. Lagens regler om citat och liknande tillåten användning gäller också. Om ett villkor strider mot tvingande lag gäller lagen, och resten av avtalet gäller i den mån det är skäligt.
+8. Delar som andra har gjort. Programmet innehåller komponenter med egna licenser. De står i THIRD-PARTY-NOTICES.txt. För de delarna gäller deras licenser före det här avtalet, och inget här begränsar de rättigheter de ger dig. Microsofts körtidsfiler får bara användas tillsammans med programmet, enligt Microsofts villkor.
+9. Tidigare versioner. Har du fått en tidigare kopia under GNU General Public License behåller du de rättigheter som följde med just den kopian.
+10. Namn och varumärken. Avtalet ger ingen rätt att använda programmets namn eller logotyp som kännetecken för något eget. Andra namn och varumärken tillhör sina ägare. Programmet är inte knutet till eller godkänt av dem.
+11. Alpha och ansvar. Programmet är en testversion och kan innehålla fel. Det lämnas i befintligt skick, utan garantier, så långt lagen tillåter. Säkerhetskopiera det som är viktigt. Inget här begränsar ansvar som inte får begränsas enligt lag, till exempel för uppsåt, grov vårdslöshet, personskada, produktansvar eller konsumenters rättigheter.
+12. Framtida versioner. Nya versioner, funktioner och tjänster kan få andra villkor eller kosta pengar. En Alpha-version som du redan har fått blir inte avgiftsbelagd i efterhand. Nättjänster, som Community, kan ändras eller avslutas av tekniska, säkerhetsmässiga, rättsliga eller ekonomiska skäl. Försämras en tjänst väsentligt för dig får du veta det i skälig tid, om det är möjligt, och kan sluta använda den utan kostnad.
+13. Synpunkter. Skickar du frivilligt förslag eller felrapporter får ägaren använda dem fritt och utan ersättning för att förbättra programmet. Dina personuppgifter hanteras enligt integritetspolicyn.
+14. Upphörande. Bryter du allvarligt mot avtalet upphör din rätt att använda programmet, och du ska avinstallera det. Kan felet rättas till får du först en rimlig möjlighet att göra det, om det inte är brådskande att skydda andra.
+15. Tillämplig lag. Svensk lag gäller. Är du konsument behåller du det skydd som tvingande lag i landet där du bor ger dig, och du kan vända dig till domstol där. Språkversionerna är avsedda att betyda samma sak. Skiljer de sig åt gäller den svenska, men en oklarhet tolkas till konsumentens fördel när lagen kräver det.
+
+Skriftligt tillstånd kan ges med e-post. Det begärs hos ägaren på houdiniandtwitch@gmail.com.
+
+========================================================================
+
+اتفاقية الترخيص – Houdini & Twitch
+
+الإصدار ‎2026-12-23-alpha-3‎. حقوق النشر © 2026 ‎Jaafar Jameel‎. جميع الحقوق محفوظة.
+
+يُشار هنا بكلمة "المالك" إلى ‎Jaafar Jameel‎، الذي ينشر مشروع Houdini & Twitch باسم المطوّر ‎Houdini-N‎.
+
+1. الملكية. يحتفظ المالك بجميع حقوقه في البرنامج وشيفرته المصدرية وشيفرة الخادم والتصميم والوثائق. تحصل أنت على حق استخدام البرنامج، ولا يُباع لك، ولا يشمل ذلك الشيفرة المصدرية.
+2. ما يحق لك. يحق لك تثبيت البرنامج واستخدامه مجانًا خلال مرحلة ألفا، للاستخدام الشخصي على أجهزتك. ويحق لك عمل نسخ احتياطية ووضع رابط إلى صفحة التنزيل الرسمية.
+3. ما يتطلب إذنًا خطيًا من المالك:
+   - إعادة توزيع البرنامج أو إتاحته للتنزيل
+   - بيع البرنامج أو نسخ معدّلة منه أو تأجيرها أو منح تراخيص فرعية لها أو استغلالها تجاريًا بأي طريقة أخرى
+   - تعديل البرنامج أو البناء عليه أو إصداره باسم آخر
+   - استخدام شيفرته أو تصميمه أو خدمته على الإنترنت في منتج آخر أو خدمة أخرى
+   - إزالة إشعارات حقوق النشر أو تجاوز القيود التقنية
+   - تفكيك البرنامج أو استخراج شيفرته المصدرية بأي طريقة أخرى، إلا حيث يسمح القانون بذلك
+4. المقاطع والبث المباشر. يحق لك عرض البرنامج في المقاطع والبث المباشر والصور والمراجعات والأدلة، حتى عندما تربح من المحتوى، مثلًا من الإعلانات أو الرعاية أو الاشتراكات أو الهدايا. ولا يُعدّ ذلك استغلالًا تجاريًا للبرنامج. لكن لا يحق لك بيع البرنامج أو تقاضي مقابل للوصول إليه أو الإيحاء بأنك شريك للمالك. وإذا عرضت أسماء الآخرين أو صورهم أو رسائلهم، فأنت مسؤول عن امتلاك الحق في ذلك.
+5. الإصدارات الرسمية. الإصدارات الرسمية هي فقط ما ينشره المالك بنفسه على https://github.com/Houdini-N/Houdini-Launcher . لا يجوز لأحد دون إذن خطي أن يدّعي أنه المشروع أو المالك أو أنه يمثلهما، أو أن يوزّع نسخة غير مصرح بها أو معدّلة على أنها رسمية. ويحق لك دائمًا ذكر المشروع بصدق، مثلًا في مراجعة.
+6. حق المالك في الربح من المنتج. يحتفظ المالك بالحق في تقاضي مقابل عن المنتج والربح منه عبر الميزات المدفوعة والاشتراكات وتراخيص الشركات والتبرعات والشراكات وغيرها من نماذج الدخل المشروعة. ستعرف السعر والشروط مسبقًا، ولن تدفع أبدًا دون موافقتك الصريحة. ولا يتحول الاستخدام المجاني أبدًا إلى اشتراك مدفوع تلقائيًا. التبرع طوعي، ولا يمنح ملكية ولا تأثيرًا ولا ميزات إضافية.
+7. الحقوق القانونية. لا تحدّ هذه الاتفاقية من أي حق يمنحك إياه القانون ولا يجوز التنازل عنه بعقد. ومن ذلك الحق في عمل النسخ الاحتياطية اللازمة، وفي ملاحظة طريقة عمل البرنامج ودراستها واختبارها، وفي تفكيكه في حالات معينة لتعمل معه برامج أخرى، وحقوقك كمستهلك. وتسري كذلك أحكام القانون بشأن الاقتباس وما يشبهه من استخدام مسموح. إذا تعارض شرط مع قانون إلزامي يسري القانون، وتبقى بقية الاتفاقية سارية بالقدر المعقول.
+8. أجزاء من صنع آخرين. يحتوي البرنامج على مكونات لها تراخيصها الخاصة، وهي مذكورة في THIRD-PARTY-NOTICES.txt. تسري تراخيص تلك الأجزاء عليها قبل هذه الاتفاقية، ولا يحدّ أي شيء هنا من الحقوق التي تمنحك إياها. لا تُستخدم ملفات التشغيل من Microsoft إلا مع البرنامج ووفق شروط Microsoft.
+9. الإصدارات السابقة. إذا حصلت على نسخة سابقة بموجب رخصة جنو العمومية (GPL)، فإنك تحتفظ بالحقوق التي رافقت تلك النسخة.
+10. الأسماء والعلامات التجارية. لا تمنح هذه الاتفاقية حق استخدام اسم البرنامج أو شعاره علامةً لشيء يخصك. الأسماء والعلامات الأخرى ملك لأصحابها، والبرنامج غير تابع لهم ولا معتمد منهم.
+11. مرحلة ألفا والمسؤولية. البرنامج إصدار تجريبي وقد يحتوي على أخطاء. يُقدَّم كما هو دون ضمان، بالقدر الذي يسمح به القانون. احتفظ بنسخة احتياطية مما يهمك. لا يحدّ أي شيء هنا من مسؤولية لا يجيز القانون الحد منها، مثل المسؤولية عن الفعل المتعمد أو الإهمال الجسيم أو الإصابة الشخصية أو المسؤولية عن المنتجات أو حقوق المستهلكين.
+12. الإصدارات المستقبلية. قد تخضع الإصدارات والميزات والخدمات الجديدة لشروط أخرى أو تكون مدفوعة. لن تُفرض رسوم لاحقًا على إصدار ألفا حصلت عليه بالفعل. قد تتغير الخدمات على الإنترنت، مثل المجتمع، أو تتوقف لأسباب تقنية أو أمنية أو قانونية أو مالية. وإذا ساءت خدمة بشكل جوهري بالنسبة إليك، فستُبلَّغ خلال مدة معقولة إن أمكن، ويمكنك التوقف عن استخدامها دون تكلفة.
+13. الملاحظات. إذا أرسلت اقتراحات أو بلاغات عن أخطاء باختيارك، فيجوز للمالك استخدامها بحرية ودون مقابل لتحسين البرنامج. تُعالج بياناتك الشخصية وفق سياسة الخصوصية.
+14. الإنهاء. إذا خالفت هذه الاتفاقية مخالفة جسيمة، ينتهي حقك في استخدام البرنامج وعليك إلغاء تثبيته. وإذا كان يمكن إصلاح المخالفة، تُمنح أولًا فرصة معقولة لذلك، ما لم تكن حماية الآخرين عاجلة.
+15. القانون. يسري القانون السويدي. إذا كنت مستهلكًا، تحتفظ بالحماية التي تمنحك إياها القوانين الإلزامية في البلد الذي تعيش فيه، ويمكنك اللجوء إلى المحكمة هناك. يُقصد بالنسخ اللغوية أن تحمل المعنى نفسه. عند اختلافها تُعتمد النسخة السويدية، لكن يُفسَّر الغموض لصالح المستهلك عندما يقتضي القانون ذلك.
+
+يمكن منح الإذن الخطي بالبريد الإلكتروني. ويُطلب من المالك على ‎houdiniandtwitch@gmail.com‎ .

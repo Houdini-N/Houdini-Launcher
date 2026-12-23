@@ -1,0 +1,10 @@
+name: Idea or wish
+description: Something Houdini & Twitch could do.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and why?
+    validations:
+      required: true
