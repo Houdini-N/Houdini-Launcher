@@ -2,7 +2,7 @@
 
 Newest first. Each version's files are under [Releases](../../releases).
 
-## 0.4.0 Alpha, not released yet
+## 0.4.0 Alpha, 24 December 2026
 
 The first public version.
 
