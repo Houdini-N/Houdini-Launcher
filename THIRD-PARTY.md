@@ -19,7 +19,9 @@ Names of stores, platforms, games and hardware makers are their owners' trademar
 | --- | --- | --- |
 | Microsoft WebView2 SDK loader | BSD-3-Clause | Starts Windows' own web view. |
 | Discord's mark | Path from Simple Icons, CC0-1.0; the mark is Discord's trademark | The Discord button, unchanged as Discord's brand page asks. |
+| RNNoise | BSD-3-Clause | The strong noise reduction in calls. |
 | Playnite library plugins | MIT | Where some stores record installed games, and Battle.net's product codes. |
+| GameLib.NET | MIT | Where Riot, EA and Rockstar record installed games. |
 
 ## Source code of the MPL-2.0 parts
 
@@ -52,6 +54,7 @@ Exact versions, including transitive ones, are pinned in `Cargo.lock` and `apps/
 | tempfile | 3.27.0 | MIT OR Apache-2.0 |
 | thiserror | 2.0.21 | MIT OR Apache-2.0 |
 | walkdir | 2.5.1 | Unlicense/MIT |
+| webview2-com | 0.39.1 | MIT |
 | windows | 0.61.3 | MIT OR Apache-2.0 |
 | winreg | 0.55.0 | MIT |
 | zip | 9.10.1 | MIT |
@@ -72,6 +75,8 @@ Exact versions, including transitive ones, are pinned in `Cargo.lock` and `apps/
 | @types/react | 19.3.4 | MIT |
 | @types/react-dom | 19.3.0 | MIT |
 | @vitejs/plugin-react | 6.3.1 | MIT |
+| livekit-client | 2.26.3 | Apache-2.0 |
+| @sapphi-red/web-noise-suppressor | 0.4.2 | MIT |
 | lucide-react | 1.94.0 | ISC |
 | react | 19.3.1 | MIT |
 | react-dom | 19.3.1 | MIT |
@@ -80,3 +85,7 @@ Exact versions, including transitive ones, are pinned in `Cargo.lock` and `apps/
 | @electric-sql/pglite (tests only) | 0.6.4 | Apache-2.0 |
 | ws (tests only) | 8.23.4 | MIT |
 | vitest | 5.1.2 | MIT |
+
+## Prototypes, not in the launcher
+
+On the voice server, fetched unchanged from their makers: LiveKit server 1.14.1 (Apache-2.0) and Caddy 2.11.9 (Apache-2.0).

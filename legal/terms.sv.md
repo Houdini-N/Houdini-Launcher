@@ -1,6 +1,6 @@
 # Användarvillkor – Houdini & Twitch
 
-Version 2026-12-23-alpha-3
+Version 2026-12-24-alpha-4
 
 1. **Programmet.** Houdini & Twitch ges ut av Jaafar Jameel under utvecklarnamnet Houdini-N. Kontakt: houdiniandtwitch@gmail.com. Licensavtalet säger vad du får göra med själva programmet. De här villkoren gäller hur du använder launchern och Community.
 2. **Dina spel.** Använd launchern bara med spel och program som du har skaffat lagligt och har rätt att köra. Du ansvarar för de program du lägger till och startar.

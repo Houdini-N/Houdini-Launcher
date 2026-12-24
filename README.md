@@ -8,14 +8,15 @@ One launcher for your Windows games, with measured performance, achievements and
 
 [Svenska](README.sv.md) · [العربية](README.ar.md)
 
-> **Public Alpha 0.4.0.** Free to use, with every function open to everyone. Expect faults, and back up what matters to you.
+> **Public Alpha 0.5.0.** Free to use, with every function open to everyone. Expect faults, and back up what matters to you.
 
 ## What it does
 
 | Part | What you get |
 | --- | --- |
-| **Library** | Finds games from Steam, Epic, GOG, the Xbox app, Ubisoft Connect, Battle.net and Amazon Games. Add any other Windows game yourself. |
+| **Library** | One search finds games from Steam, Epic, GOG, the Xbox app, Ubisoft Connect, Battle.net, Amazon Games, Riot, the EA app and Rockstar, and looks on the drives and in the folders you choose. A store's game is started by its own store. |
 | **Community** | Friends, private chat and groups with text channels. Text colours, stickers, pictures, reactions and game invitations. For people over 18 with an invitation code. |
+| **Voice and sharing** | Call a friend, or meet in a group's Live Lounges. Share a window or a screen with its sound, and turn on your camera if you like. |
 | **Monitor** | Live load, temperature and power for processor, graphics card and memory, where Windows and the hardware report them. |
 | **Benchmark** | Real frame times, stutters and comparisons between runs. |
 | **Graphics** | AMD FSR in a test scene, and safe use of OptiScaler, which you download yourself. |
@@ -25,6 +26,8 @@ One launcher for your Windows games, with measured performance, achievements and
 Every number is measured. What cannot be read is shown as not available.
 
 ![A group with text channels, coloured messages and a game invitation](images/community.png)
+
+![A Live Lounge with three people, one of them talking](images/voice.png)
 
 | Live monitor | Achievements |
 | --- | --- |
@@ -44,6 +47,7 @@ The interface is in English, Swedish and Arabic, with light, dark and AMOLED the
 | Graphics | Any card. The FSR test scene needs Direct3D 12 |
 | Frame times | Administrator, or the group Performance Log Users |
 | Community | A Google account, an invitation code and 18 years or older |
+| Voice | A microphone to talk; you can listen without one. Headphones are best |
 
 Tested on Windows 11 with an AMD processor and graphics card. Windows 10, NVIDIA and Intel graphics are not tested yet.
 
@@ -57,7 +61,7 @@ Step by step, with updating and uninstalling: [INSTALL.md](INSTALL.md).
 
 ## Privacy
 
-The launcher needs no account and sends no usage statistics. Community is voluntary and keeps its data in Ireland (EU). Messages are encrypted on the way but not end-to-end. Read the [privacy policy](legal/privacy.en.md).
+The launcher needs no account and sends no usage statistics. Community is voluntary and keeps its data in Ireland (EU). Messages are encrypted on the way but not end-to-end. Calls are encrypted on your PC and pass through our server in Finland (EU), which is not given the key. That is no protection against whoever runs the service, since the key comes from our database. Houdini has no function that records calls. Read the [privacy policy](legal/privacy.en.md).
 
 ## Licence
 

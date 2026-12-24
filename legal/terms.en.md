@@ -1,6 +1,6 @@
 # Terms of use – Houdini & Twitch
 
-Version 2026-12-23-alpha-3
+Version 2026-12-24-alpha-4
 
 1. **The program.** Houdini & Twitch is published by Jaafar Jameel under the developer name Houdini-N. Contact: houdiniandtwitch@gmail.com. The licence agreement says what you may do with the program itself. These terms are about how you use the launcher and Community.
 2. **Your games.** Use the launcher only with games and programs that you have obtained legally and have the right to run. You are responsible for the programs you add and start.

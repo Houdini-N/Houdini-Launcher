@@ -6,12 +6,13 @@ En launcher för alla dina Windows-spel, med uppmätt prestanda, achievements oc
 
 **[Ladda ner](../../releases/latest)** · [Installera](INSTALL.md) · [Nyheter](CHANGELOG.md) · [Kända problem](KNOWN-LIMITATIONS.md) · [Discord](https://discord.gg/NdrRTzPV3S) · [English](README.md) · [العربية](README.ar.md)
 
-> **Public Alpha 0.4.0.** Gratis att använda, med alla funktioner öppna för alla. Räkna med fel, och säkerhetskopiera det som är viktigt.
+> **Public Alpha 0.5.0.** Gratis att använda, med alla funktioner öppna för alla. Räkna med fel, och säkerhetskopiera det som är viktigt.
 
 ## Det här kan den
 
-- **Bibliotek:** hittar spel från Steam, Epic, GOG, Xbox-appen, Ubisoft Connect, Battle.net och Amazon Games. Andra Windows-spel lägger du till själv.
+- **Bibliotek:** en sökning hittar spel från Steam, Epic, GOG, Xbox-appen, Ubisoft Connect, Battle.net, Amazon Games, Riot, EA-appen och Rockstar, och letar på de enheter och i de mappar du väljer. En butiks spel startas av sin egen butik.
 - **Community:** vänner, privat chatt och grupper med textkanaler. Textfärger, stickers, bilder, reaktioner och spelinbjudningar. För dig över 18 med inbjudningskod.
+- **Röst och delning:** ring en vän eller träffas i gruppens Live Lounges. Dela ett fönster eller en skärm med ljud, och slå på kameran om du vill.
 - **Monitor:** belastning, temperatur och effekt i realtid, där Windows och hårdvaran lämnar värdena.
 - **Benchmark:** riktiga bildrutetider, hack och jämförelser.
 - **Grafik:** AMD FSR i en testscen och säker användning av OptiScaler, som du laddar ner själv.
@@ -21,6 +22,8 @@ En launcher för alla dina Windows-spel, med uppmätt prestanda, achievements oc
 Alla siffror är uppmätta. Det som inte går att läsa visas som ej tillgängligt.
 
 ![En grupp med textkanaler, färgade meddelanden och en spelinbjudan](images/community.png)
+
+![En Live Lounge med tre personer, där en pratar](images/voice.png)
 
 | Monitor | Achievements |
 | --- | --- |
@@ -42,7 +45,7 @@ Nyheter, frågor och folk att spela med: **[gå med i vår Discord](https://disc
 
 ## Integritet och licens
 
-Launchern kräver inget konto och skickar ingen användningsstatistik. Community är frivilligt och sparar sina uppgifter på Irland (EU). Meddelanden är inte totalsträckskrypterade.
+Launchern kräver inget konto och skickar ingen användningsstatistik. Community är frivilligt och sparar sina uppgifter på Irland (EU). Meddelanden är inte totalsträckskrypterade. Samtal krypteras på din dator och går genom vår server i Finland (EU), som inte får nyckeln. Det skyddar inte mot den som driver tjänsten, eftersom nyckeln kommer från vår databas. Houdini har ingen funktion som spelar in samtal.
 
 Copyright © 2026 Jaafar Jameel. Alla rättigheter förbehålls. Ges ut av Houdini-N. Programmet är gratis under Alpha men är inte öppen källkod. Försäljning, ändring och vidarespridning kräver skriftligt tillstånd. Du får gärna visa programmet i videor och direktsändningar, även när du tjänar pengar på dem.
 
