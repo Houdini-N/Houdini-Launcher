@@ -4,6 +4,21 @@
 
 Newest first. Each version's files are under [Releases](../../releases).
 
+## 0.5.2 Alpha, 25 December 2026
+
+**Everybody should update.** 0.5.1 and earlier could change a game's saves and files while the game was running, if it was started outside Houdini, for example from Steam. That could cost progress. It only happened when you pressed Restore, or changed a graphics add-on, during play. 0.5.2 refuses.
+
+**Fixed**
+- **Saves are never restored while the game runs,** also when you started it from Steam, another store or by hand.
+- **The same goes for graphics add-ons and a game's own graphics settings.** If Houdini cannot tell whether the game is closed, nothing is changed.
+- More than a hundred texts that were only in English, most of them messages about faults, are now in Swedish and Arabic too.
+
+**New**
+- **Close game,** beside Play, while the game runs. The game is asked to close and is never forced. Save in the game first.
+- **Why Restore waits** is said while the game runs, and what “Before a restore” means: restore that copy to undo.
+
+**Find your backups:** open the game in the Library and choose **Backups**. Choose the save folder under **Profile** first. Your earlier backups are still there.
+
 ## 0.5.1 Alpha, 25 December 2026
 
 Faults you reported in 0.5.0, and what you asked for around voice and sharing.

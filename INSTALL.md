@@ -11,7 +11,7 @@ Right-click the portable ZIP, choose **Extract All…** and start `Houdini & Twi
 ## Checking a download
 Compare the result with the line for the same file in `SHA256SUMS.txt`:
 ```powershell
-Get-FileHash .\HoudiniTwitch-0.5.1-alpha-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\HoudiniTwitch-0.5.2-alpha-x64-setup.exe -Algorithm SHA256
 ```
 
 ## Benchmarks and frame rate

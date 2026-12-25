@@ -1,4 +1,4 @@
-# Known problems and limits (0.5.1 Alpha)
+# Known problems and limits (0.5.2 Alpha)
 
 - **Alpha software.** Settings and data formats may change between versions.
 - **Not signed.** Windows SmartScreen may warn: compare the checksum, then More info > Run anyway.
@@ -23,6 +23,10 @@
   connection or the PC cannot keep up. Below about 3 Mbit/s up, text is soft while it scrolls. After a break the figure can
   pass 60 for a moment, when delayed pictures arrive together. Tried with AMD graphics only.
 - **Windows' own window for choosing what to share** is in Windows' language and look.
+- **Saves are only restored while the game is closed.** A game that stays behind in the background counts as running: the
+  message names the program. **Close game** asks the game to close, as the cross in its corner does, and never forces it,
+  so some games ignore it, and a game added by hand is only closed when it runs as the very program you chose.
+  Restoring is tried with PEAK from Steam; closing only with a test game.
 - **Notices above a game** cannot be shown in exclusive full screen. There you only hear them.
 - **Joining a friend's session** opens Steam lobby links and Roblox server links that somebody pastes.
   It is tested with made-up links, not yet with two people in a real game. Houdini cannot see how many

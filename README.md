@@ -8,7 +8,7 @@ One launcher for your Windows games, with measured performance, achievements and
 
 [Svenska](README.sv.md) · [العربية](README.ar.md)
 
-> **Public Alpha 0.5.1.** Free to use, with every function open to everyone. Expect faults, and back up what matters to you.
+> **Public Alpha 0.5.2.** Free to use, with every function open to everyone. Expect faults, and back up what matters to you.
 
 ## What it does
 

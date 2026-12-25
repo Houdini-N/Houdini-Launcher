@@ -6,7 +6,7 @@ En launcher för alla dina Windows-spel, med uppmätt prestanda, achievements oc
 
 **[Ladda ner](../../releases/latest)** · [Installera](INSTALL.md) · [Nyheter](CHANGELOG.sv.md) · [Kända problem](KNOWN-LIMITATIONS.md) · [Discord](https://discord.gg/NdrRTzPV3S) · [English](README.md) · [العربية](README.ar.md)
 
-> **Public Alpha 0.5.1.** Gratis att använda, med alla funktioner öppna för alla. Räkna med fel, och säkerhetskopiera det som är viktigt.
+> **Public Alpha 0.5.2.** Gratis att använda, med alla funktioner öppna för alla. Räkna med fel, och säkerhetskopiera det som är viktigt.
 
 ## Det här kan den
 

@@ -2,6 +2,21 @@
 
 [English](CHANGELOG.md) · [العربية](CHANGELOG.ar.md)
 
+## 0.5.2 Alpha, 25 December 2026
+
+**Alla bör uppdatera.** 0.5.1 och tidigare kunde ändra ett spels sparfiler och spelfiler medan spelet var igång, om det startats utanför Houdini, till exempel från Steam. Då kunde framsteg gå förlorade. Det hände bara om du tryckte på Återställ, eller ändrade ett grafiktillägg, under spelet. 0.5.2 vägrar.
+
+**Rättat**
+- **Sparfiler återställs aldrig medan spelet är igång,** även när du startat det från Steam, en annan butik eller för hand.
+- **Samma sak gäller grafiktillägg och spelets egna grafikinställningar.** Kan Houdini inte avgöra om spelet är stängt ändras inget.
+- Över hundra texter som bara fanns på engelska, mest felmeddelanden, finns nu även på svenska och arabiska.
+
+**Nytt**
+- **Stäng spelet,** bredvid Spela, medan spelet är igång. Spelet ombeds att stänga sig och tvingas aldrig. Spara i spelet först.
+- **Varför Återställ väntar** står medan spelet är igång, och vad ”Före återställning” betyder: återställ den kopian för att ångra.
+
+**Hitta dina säkerhetskopior:** öppna spelet i Biblioteket och välj **Säkerhetskopior**. Välj först sparmappen under **Profil**. Dina tidigare kopior finns kvar.
+
 ## 0.5.1 Alpha, 25 December 2026
 
 Fel som ni rapporterade i 0.5.0, och det ni bad om kring röst och delning.
