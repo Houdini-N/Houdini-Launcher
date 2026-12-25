@@ -6,9 +6,9 @@
 
 مشغّل واحد لجميع ألعابك على Windows، مع قياس فعلي للأداء وإنجازات ومكان للدردشة واللعب مع الأصدقاء.
 
-**[تنزيل](../../releases/latest)** · [التثبيت](INSTALL.md) · [الجديد](CHANGELOG.md) · [المشكلات المعروفة](KNOWN-LIMITATIONS.md) · [Discord](https://discord.gg/NdrRTzPV3S) · [English](README.md) · [Svenska](README.sv.md)
+**[تنزيل](../../releases/latest)** · [التثبيت](INSTALL.md) · [الجديد](CHANGELOG.ar.md) · [المشكلات المعروفة](KNOWN-LIMITATIONS.md) · [Discord](https://discord.gg/NdrRTzPV3S) · [English](README.md) · [Svenska](README.sv.md)
 
-> **ألفا عامة 0.5.0.** مجاني الاستخدام، وجميع الوظائف متاحة للجميع. توقّع وجود أخطاء واحتفظ بنسخة احتياطية مما يهمك.
+> **ألفا عامة 0.5.1.** مجاني الاستخدام، وجميع الوظائف متاحة للجميع. توقّع وجود أخطاء واحتفظ بنسخة احتياطية مما يهمك.
 
 ![المجموعة نفسها بالعربية](images/arabic.png)
 

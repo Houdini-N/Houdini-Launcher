@@ -1,6 +1,6 @@
 # Licensavtal – Houdini & Twitch
 
-Version 2026-12-24-alpha-4. Copyright © 2026 Jaafar Jameel. Alla rättigheter förbehålls.
+Version 2026-12-25-alpha-5. Copyright © 2026 Jaafar Jameel. Alla rättigheter förbehålls.
 
 Jaafar Jameel, som ger ut projektet Houdini & Twitch under utvecklarnamnet Houdini-N, kallas här "ägaren".
 

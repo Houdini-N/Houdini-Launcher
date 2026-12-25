@@ -1,6 +1,33 @@
 # Version history
 
+[Svenska](CHANGELOG.sv.md) · [العربية](CHANGELOG.ar.md)
+
 Newest first. Each version's files are under [Releases](../../releases).
+
+## 0.5.1 Alpha, 25 December 2026
+
+Faults you reported in 0.5.0, and what you asked for around voice and sharing.
+
+**Fixed**
+- **World of Warcraft: Forever** is known by its right name and cover, and is started by Battle.net itself. Other Battle.net games that 0.5.0 did not know are found too, such as Cyberpunk 2077 and The Witcher 3.
+- **Play time** counts the game, not a helper that opens before it.
+- **Notices when the window is closed.** Houdini asks once whether it may stay beside the clock and start with Windows. What came while it was closed is told when it starts.
+- **Blurred sharing.** On a weak connection the picture gets smaller instead of blurred, and large again when it stands still.
+- **21, 24 or 32 pictures a second** while sharing a game. At most 60 are sent.
+- **Pictures:** a slow upload is not cut off after 15 seconds, more files are accepted, and what went wrong is said where you see it.
+- The figures count each shared picture by itself, not together with cameras.
+
+**New**
+- **Games you start outside Houdini** are recognised and added to the library. Turn it off in Settings if you like.
+- **Up to three people share at the same time.** See them beside each other or make one large.
+- **See your own shared picture**, or hide it while the sharing goes on.
+- **Movement or Sharp text:** choose what matters most in what you share.
+- **Invite friends to a Live Lounge** with a right click. They choose Join or Decline.
+- **Show my game activity to friends** is on for new members, and is said when you make your profile. If you already have an account, your choice stays.
+
+**If you come from 0.5.0:** the privacy policy says more about game activity, so you are asked to accept the terms again. Friends with 0.5.0 can still chat, talk and share with you. 0.5.0 stays under Releases if you need to go back.
+
+**Not verified yet, and known problems:** [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md)
 
 ## 0.5.0 Alpha, 24 December 2026
 

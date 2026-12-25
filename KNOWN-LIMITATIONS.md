@@ -1,4 +1,4 @@
-# Known problems and limits (0.5.0 Alpha)
+# Known problems and limits (0.5.1 Alpha)
 
 - **Alpha software.** Settings and data formats may change between versions.
 - **Not signed.** Windows SmartScreen may warn: compare the checksum, then More info > Run anyway.
@@ -11,11 +11,17 @@
 - **Voice and sharing** go through one server of ours. It takes at most 20 people in a lounge and 60 in calls at the
   same time, and a few shared screens. Voice goes before sharing: when the server is near its limit, new sharing is
   refused. If the month's traffic is used up, voice is off until there is room again; everything else goes on.
-- **Both need 0.5.0.** Somebody with 0.4.0 can chat as before, but sees no lounges and cannot be called.
+- **Both need 0.5.0 or later.** Somebody with 0.4.0 can chat as before, but sees no lounges and cannot be called. 0.5.0
+  shows one shared picture at a time, and an invitation to a lounge as an ordinary game invitation.
+- **Notices need Houdini to run,** at least beside the clock. What you missed is told when it starts again, except
+  **missed calls**: while it is completely closed the caller hears that you are not here, and you are not told afterwards.
+  After a real restart of Windows we have seen Houdini start by itself beside the clock and connect. That a notice
+  is then shown has not been confirmed yet.
 - **Who talks, and whose microphone is on,** is shown for the lounge you are in. Of other lounges you see who is
   there, how many, who shares, and who a moderator has silenced.
-- **1080p at 60 pictures a second** is a goal, not a promise: it depends on both PCs and connections. The shared
-  picture has been tried with AMD graphics only.
+- **Sharing** sends at most 60 pictures a second. The quality you choose is the most it may be: it goes lower when the
+  connection or the PC cannot keep up. Below about 3 Mbit/s up, text is soft while it scrolls. After a break the figure can
+  pass 60 for a moment, when delayed pictures arrive together. Tried with AMD graphics only.
 - **Windows' own window for choosing what to share** is in Windows' language and look.
 - **Notices above a game** cannot be shown in exclusive full screen. There you only hear them.
 - **Joining a friend's session** opens Steam lobby links and Roblox server links that somebody pastes.
@@ -25,8 +31,10 @@
   tried with made-up installations; EA and Rockstar only with made-up records. Ubisoft, GOG, Amazon, and Roblox and
   Minecraft from their own web pages have not been tried with a real game. If something is missing, use
   **Find games > Add folder** and tell us.
-- **World of Warcraft** is now started through Battle.net. That is tried with a stand-in for Battle.net, not yet with
-  the real game. If it still says BLZ51914400, please report it.
+- **World of Warcraft: Forever** is started through Battle.net with its own code. That is tried with a stand-in for
+  Battle.net, not yet with the real game. If it still says BLZ51914400, please report it.
+- **Games started outside Houdini** are recognised by the stores' records, by Windows' own list of games and by files game
+  engines leave. A game none of them knows must be added by hand. If a program is added by mistake, remove it, and it stays away.
 - **Roblox badges** are not part of this version: Roblox does not let apps ask for a user's API key.
 - **Windows 10, NVIDIA and Intel graphics** are not tested yet.
 - **Windows games only.** Programs made for a console are named as such and not started.
@@ -41,7 +49,7 @@
   rights or membership of the Performance Log Users group.
 - **The FPS overlay** is a window of its own above the game. It shows in borderless and windowed
   games; Windows draws nothing above a game in exclusive full screen. A game started outside the
-  launcher can take up to 15 seconds to be recognised.
+  launcher can take up to 15 seconds to be recognised, or half a minute the first time.
 - **Processor core temperature and motherboard fans** need a driver in the Windows kernel, which is
   not installed. Processor power comes from Windows' own energy meter, where the processor has one.
 - **OptiScaler has not been tried in a real game yet.** Turning it on and putting a game's files back
