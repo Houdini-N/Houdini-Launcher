@@ -15,6 +15,8 @@
 - **Stäng spelet,** bredvid Spela, medan spelet är igång. Spelet ombeds att stänga sig och tvingas aldrig. Spara i spelet först.
 - **Varför Återställ väntar** står medan spelet är igång, och vad ”Före återställning” betyder: återställ den kopian för att ångra.
 
+**Känt fel:** säkerhetskopior fungerar inte för spel från Xbox-appen än. **Inte provat än:** knappen Stäng spelet med riktiga spel, skyddet med andra butiker än Steam eller med anti-cheat, World of Warcraft: Forever genom riktiga Battle.net, NVIDIA, Intel och Windows 10.
+
 **Hitta dina säkerhetskopior:** öppna spelet i Biblioteket och välj **Säkerhetskopior**. Välj först sparmappen under **Profil**. Dina tidigare kopior finns kvar.
 
 ## 0.5.1 Alpha, 25 December 2026

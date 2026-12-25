@@ -26,7 +26,9 @@
 - **Saves are only restored while the game is closed.** A game that stays behind in the background counts as running: the
   message names the program. **Close game** asks the game to close, as the cross in its corner does, and never forces it,
   so some games ignore it, and a game added by hand is only closed when it runs as the very program you chose.
-  Restoring is tried with PEAK from Steam; closing only with a test game.
+  Restoring is tried with PEAK from Steam; closing only with a test game. Neither is tried with other stores or anti-cheat.
+- **Backups do not work for games from the Xbox app yet.** You get a message about an ID that is not valid, and nothing
+  is copied. Earlier versions have the same fault.
 - **Notices above a game** cannot be shown in exclusive full screen. There you only hear them.
 - **Joining a friend's session** opens Steam lobby links and Roblox server links that somebody pastes.
   It is tested with made-up links, not yet with two people in a real game. Houdini cannot see how many

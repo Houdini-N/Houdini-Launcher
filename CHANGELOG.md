@@ -17,6 +17,8 @@ Newest first. Each version's files are under [Releases](../../releases).
 - **Close game,** beside Play, while the game runs. The game is asked to close and is never forced. Save in the game first.
 - **Why Restore waits** is said while the game runs, and what “Before a restore” means: restore that copy to undo.
 
+**Known fault:** backups do not work for games from the Xbox app yet. The rest is in [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md).
+
 **Find your backups:** open the game in the Library and choose **Backups**. Choose the save folder under **Profile** first. Your earlier backups are still there.
 
 ## 0.5.1 Alpha, 25 December 2026
