@@ -4,9 +4,9 @@
 
 En launcher för alla dina Windows-spel, med uppmätt prestanda, achievements och en plats att chatta och spela med vänner.
 
-**[Ladda ner](../../releases/latest)** · [Installera](INSTALL.md) · [Nyheter](CHANGELOG.sv.md) · [Kända problem](KNOWN-LIMITATIONS.md) · [Discord](https://discord.gg/NdrRTzPV3S) · [English](README.md) · [العربية](README.ar.md)
+**[Ladda ner](../../releases/latest)** · [Installera](INSTALL.md) · [Nyheter](CHANGELOG.sv.md) · [Kända problem](KNOWN-LIMITATIONS.sv.md) · [Discord](https://discord.gg/NdrRTzPV3S) · [English](README.md) · [العربية](README.ar.md)
 
-> **Public Alpha 0.5.2.** Gratis att använda, med alla funktioner öppna för alla. Räkna med fel, och säkerhetskopiera det som är viktigt.
+> **Public Alpha 0.6.0.** Gratis att använda, med alla funktioner öppna för alla. Räkna med fel, och säkerhetskopiera det som är viktigt.
 
 ## Det här kan den
 

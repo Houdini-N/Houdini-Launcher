@@ -4,6 +4,23 @@
 
 Newest first. Each version's files are under [Releases](../../releases).
 
+## 0.6.0 Alpha, 26 December 2026
+
+**You are asked to read and accept the terms again.** The privacy policy has new text about reports. The rest is unchanged.
+
+**New**
+- **Report a problem** is under Settings, on a game's page, and shown when a game has crashed. If Houdini itself crashed, it asks once the next time it starts.
+- **You see the whole text first.** Nothing is sent by itself. Houdini takes out names, folder paths, addresses and keys, but does not recognise everything, so read the text before you send it. Each part can be left out.
+- **Without an account or a connection** you can copy or save the report. If you are signed in to Community but offline, it waits on your PC and is sent once only.
+- **My tickets** shows number, status and answers. There you can answer, say whether it helped, or delete the ticket.
+- **A notice** comes when you get an answer, also if Houdini was closed at the time.
+
+**Good to know:** a ticket that waits for your answer closes after 30 days. The technical part is deleted 30 days after the ticket was closed, and at the latest 90 days after the last thing that happened in it.
+
+**Known fault:** backups do not work for games from the Xbox app yet. If **Back up before every launch** is on for such a game, Houdini does not start it. Turn that off and the game starts.
+
+**Not tried yet:** reports have been tried in the real service with one account, from sending to answer, closing and deleting. Opening a ticket again, closing and deleting by itself, and two separate accounts are so far only tried in a test environment. NVIDIA, Intel and Windows 10 are not tried. The rest is in [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md).
+
 ## 0.5.2 Alpha, 25 December 2026
 
 **Everybody should update.** 0.5.1 and earlier could change a game's saves and files while the game was running, if it was started outside Houdini, for example from Steam. That could cost progress. It only happened when you pressed Restore, or changed a graphics add-on, during play. 0.5.2 refuses.

@@ -1,4 +1,6 @@
-# Known problems and limits (0.5.2 Alpha)
+# Known problems and limits (0.6.0 Alpha)
+
+[Svenska](KNOWN-LIMITATIONS.sv.md) · [العربية](KNOWN-LIMITATIONS.ar.md)
 
 - **Alpha software.** Settings and data formats may change between versions.
 - **Not signed.** Windows SmartScreen may warn: compare the checksum, then More info > Run anyway.
@@ -28,7 +30,13 @@
   so some games ignore it, and a game added by hand is only closed when it runs as the very program you chose.
   Restoring is tried with PEAK from Steam; closing only with a test game. Neither is tried with other stores or anti-cheat.
 - **Backups do not work for games from the Xbox app yet.** You get a message about an ID that is not valid, and nothing
-  is copied. Earlier versions have the same fault.
+  is copied. If **Back up before every launch** is on for such a game, Houdini does not start it: turn that off, or start the
+  game from the Xbox app. Earlier versions have the same fault.
+- **Reports of problems:** the cleaning is a set of rules, not a guarantee. A password written as ordinary text may not be
+  recognised, so read the text before you send it. A crash in the graphics driver, in WebView2 or from lack of memory is not
+  noticed, so Houdini does not ask about it. You can send 10 reports a day and have 5 open. Sending needs a Community
+  account; without one you can copy or save the report. Tried in the real service with one account. Opening a ticket again,
+  closing and deleting by itself, and two separate accounts are only tried in a test environment.
 - **Notices above a game** cannot be shown in exclusive full screen. There you only hear them.
 - **Joining a friend's session** opens Steam lobby links and Roblox server links that somebody pastes.
   It is tested with made-up links, not yet with two people in a real game. Houdini cannot see how many

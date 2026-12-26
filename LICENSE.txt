@@ -1,6 +1,6 @@
 ﻿Licence agreement – Houdini & Twitch
 
-Version 2026-12-25-alpha-5. Copyright © 2026 Jaafar Jameel. All rights reserved.
+Version 2026-12-25-alpha-6. Copyright © 2026 Jaafar Jameel. All rights reserved.
 
 Jaafar Jameel, who publishes the Houdini & Twitch project under the developer name Houdini-N, is called "the owner" here.
 
@@ -32,7 +32,7 @@ Written permission can be given by email. Ask the owner for it at houdiniandtwit
 
 Licensavtal – Houdini & Twitch
 
-Version 2026-12-25-alpha-5. Copyright © 2026 Jaafar Jameel. Alla rättigheter förbehålls.
+Version 2026-12-25-alpha-6. Copyright © 2026 Jaafar Jameel. Alla rättigheter förbehålls.
 
 Jaafar Jameel, som ger ut projektet Houdini & Twitch under utvecklarnamnet Houdini-N, kallas här "ägaren".
 
@@ -64,7 +64,7 @@ Skriftligt tillstånd kan ges med e-post. Det begärs hos ägaren på houdiniand
 
 اتفاقية الترخيص – Houdini & Twitch
 
-الإصدار ‎2026-12-25-alpha-5‎. حقوق النشر © 2026 ‎Jaafar Jameel‎. جميع الحقوق محفوظة.
+الإصدار ‎2026-12-25-alpha-6‎. حقوق النشر © 2026 ‎Jaafar Jameel‎. جميع الحقوق محفوظة.
 
 يُشار هنا بكلمة "المالك" إلى ‎Jaafar Jameel‎، الذي ينشر مشروع Houdini & Twitch باسم المطوّر ‎Houdini-N‎.
 
